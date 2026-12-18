@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/AnthonyQwO">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=620&lines=Competitive+Programmer+%C2%B7+ICPC+Regional+Bronze;Maker+of+things+with+ESP32+%26+Raspberry+Pi;Building+games%2C+apps+%26+tools+for+fun;Side+project%3A+scoliosis+screening+from+gait" alt="Competitive Programmer · ICPC Regional Bronze · Maker of things with ESP32 & Raspberry Pi · Building games, apps & tools for fun · Side project: scoliosis screening from gait"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=620&lines=Maker+of+things+with+ESP32+%26+Raspberry+Pi;Building+games%2C+apps+%26+tools+for+fun;Side+project%3A+scoliosis+screening+from+gait" alt="Maker of things with ESP32 & Raspberry Pi · Building games, apps & tools for fun · Side project: scoliosis screening from gait"/>
   </a>
 </p>
 
