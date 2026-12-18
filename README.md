@@ -5,7 +5,11 @@
 I write a lot of competitive programming code (ICPC Regional Bronze), wire things up with ESP32 and Raspberry Pi,
 and build games, apps and tools for fun. Lately that includes a side project on scoliosis screening from gait.
 
-[LeetCode](https://leetcode.com/anthonyqwo) · [Medium](https://medium.com/@anthonyqwo) · [YouTube](https://www.youtube.com/@AnthonyQwO)
+<p>
+  <a href="https://leetcode.com/anthonyqwo"><img src="https://img.shields.io/badge/LeetCode-400%2B%20solved-FFA116?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode"/></a>
+  <a href="https://medium.com/@anthonyqwo"><img src="https://img.shields.io/badge/Medium-Blog-000000?style=flat-square&logo=medium&logoColor=white" alt="Medium"/></a>
+  <a href="https://www.youtube.com/@AnthonyQwO"><img src="https://img.shields.io/badge/YouTube-Channel-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"/></a>
+</p>
 
 ## About
 
