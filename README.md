@@ -1,63 +1,32 @@
-<!-- ===================== HEADER ===================== -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0ea5e9&height=220&section=header&text=Hi%2C%20I'm%20Anthony&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Yu-An%20Tang%20%E2%80%A2%20M.S.%20CS%20%40%20NYCU&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Hi, I'm Anthony"/>
-</p>
+# Hi, I'm Anthony
 
-<p align="center">
-  <a href="https://github.com/AnthonyQwO">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=620&lines=Medical+Imaging+%C3%97+Generative+Models;Competitive+Programmer+%C2%B7+ICPC+Regional+Bronze;Maker+of+things+with+ESP32+%26+Raspberry+Pi;Building+games%2C+apps+%26+tools+for+fun" alt="Typing SVG"/>
-  </a>
-</p>
+Yu-An Tang · M.S. CS @ NYCU
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=AnthonyQwO&label=Profile%20views&color=0ea5e9&style=flat-square" alt="profile views"/>
-  <a href="https://leetcode.com/anthonyqwo"><img src="https://img.shields.io/badge/LeetCode-400%2B%20solved-FFA116?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode"/></a>
-  <a href="https://medium.com/@anthonyqwo"><img src="https://img.shields.io/badge/Medium-Blog-000000?style=flat-square&logo=medium&logoColor=white" alt="Medium"/></a>
-  <a href="https://www.youtube.com/@AnthonyQwO"><img src="https://img.shields.io/badge/YouTube-Channel-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"/></a>
-</p>
+I work on medical imaging (scoliosis screening from gait), write a lot of competitive programming code
+(ICPC Regional Bronze), wire things up with ESP32 and Raspberry Pi, and build games, apps and tools for fun.
 
-<!-- ===================== ABOUT ===================== -->
-## 🧑‍💻 About Me
+[LeetCode](https://leetcode.com/anthonyqwo) · [Medium](https://medium.com/@anthonyqwo) · [YouTube](https://www.youtube.com/@AnthonyQwO)
 
-- 🎓 M.S. student in Computer Science at **National Yang Ming Chiao Tung University (NYCU)** · B.S. in CSE from **National Taiwan Ocean University**
-- 🔬 My lab works on **EEG signal processing & medical image processing**
-- 🦴 Researching **diffusion models + ControlNet** for pose estimation on atypical (scoliotic) skeletons
-- 🏆 Competitive programmer and team main coder: ICPC, NCPC, CPE
-- 🔧 Maker at heart: ESP32 / Pico / STM32, PCB design, Raspberry Pi & edge devices
-- 🎮 I love building games and interactive things with Unity, Godot and Flutter
+## About
 
-### 🌱 Right now
+I'm an M.S. student in Computer Science at **National Yang Ming Chiao Tung University (NYCU)**, after a B.S. in CSE
+from **National Taiwan Ocean University**. My lab works on EEG signal processing and medical image processing.
+My own research is on **scoliosis screening from gait**: registering 3D spines to X-rays and testing whether
+synthetic walking data helps a gait model spot spinal curvature.
 
-- 🧪 Generating synthetic scoliosis gait data (SMPL-X + motion capture) for data augmentation
-- 🔔 Building **Beckonbell**, a desktop app that rings when your AI assistants are waiting on you
-- 📚 Studying Operating Systems and Reinforcement Learning
+Outside the lab, I'm the main coder on my competitive programming team (ICPC, NCPC, CPE).
+I also like making hardware: ESP32, Pico and STM32 boards, my own PCBs, Raspberry Pi and other edge devices.
+And I keep building games and interactive things with Unity, Godot and Flutter.
 
-<!-- ===================== ACHIEVEMENTS ===================== -->
-## 🏆 Competitive Programming
+### Currently
 
-<table>
-  <tr>
-    <td width="55%" valign="top">
-      <br/>
-      🥉 <b>ICPC Asia Taoyuan Regional 2023</b> · Bronze Medal<br/><br/>
-      🥈 <b>ICPC Asia Taiwan Online Programming Contest</b> · Silver Medal (2024, 2025)<br/><br/>
-      🎖️ <b>NCPC 2024</b> · Honorable Mention<br/><br/>
-      🎖️ <b>Central Taiwan Collegiate Programming Contest</b> · Honorable Mention (2024, 2025)<br/><br/>
-      💯 <b>CPE</b> · 7/7 full score twice, best rank <b>9 / 2729</b> (top 0.3%)<br/><br/>
-      🧩 <b>LeetCode</b> · 400+ problems solved
-    </td>
-    <td width="45%" valign="top" align="center">
-      <a href="https://leetcode.com/anthonyqwo">
-        <img src="https://leetcard.jacoblin.cool/anthonyqwo?theme=dark&font=Fira%20Code&ext=heatmap" width="100%" alt="LeetCode stats"/>
-      </a>
-    </td>
-  </tr>
-</table>
+- Running the next round of experiments for [synth-scoliosis-gait](https://github.com/anthonyqwo/synth-scoliosis-gait): 3D spine registration, camera-angle tests and source-leakage checks
+- Building **Beckonbell**, a desktop app that rings when your AI assistants are waiting on you
+- Studying Operating Systems and Reinforcement Learning
 
-<!-- ===================== TECH STACK ===================== -->
-## 🛠️ Languages & Tools
+## How I actually work these days
 
-<p align="center">
+<p>
   <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude"/>
   <img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT"/>
   <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini"/>
@@ -73,113 +42,107 @@
 > It got so bad that I kept forgetting which one was waiting for me,
 > so I built **Beckonbell** to ring a bell when they need me. Yes, I had the AIs help build that too. 🔔
 
-<!-- ===================== PROJECTS ===================== -->
-## 🚀 Featured Projects
+<details>
+<summary>The stack I used to list</summary>
+<br/>
+
+`C++` · `Python` · `Swift` · `Dart` · `Rust` · `Unity` · `Godot` · `Flutter` · `ESP32 / Pico / STM32`
+
+</details>
+
+## Competitive Programming
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3>🦴 Scoliosis Pose Estimation</h3>
-      <sub><code>Research · ongoing</code></sub>
-      <p>Pose estimation for atypical skeletons. Uses diffusion models and ControlNet to synthesize scoliotic bodies (SMPL-X + Cobb angle) for data augmentation, then corrects shoulder, pelvis and spine keypoints.</p>
-      <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Diffusion-ControlNet-7C3AED?style=flat-square"/>
-      <img src="https://img.shields.io/badge/SMPL--X-0EA5E9?style=flat-square"/>
+    <td width="55%" valign="top">
+      <table>
+        <tr><th align="left">Contest</th><th align="left">Result</th><th align="left">Year</th></tr>
+        <tr><td>ICPC Asia Taiwan Online Programming Contest</td><td>Silver Medal</td><td>2024, 2025</td></tr>
+        <tr><td>Central Taiwan Collegiate Programming Contest</td><td>Honorable Mention</td><td>2024, 2025</td></tr>
+        <tr><td>NCPC</td><td>Honorable Mention</td><td>2024</td></tr>
+        <tr><td><b>ICPC Asia Taoyuan Regional</b></td><td><b>Bronze Medal</b></td><td>2023</td></tr>
+      </table>
+      <p><b>CPE</b>: 7/7 full score twice, best rank <b>9 / 2729</b> (top 0.3%)</p>
+      <p><b>LeetCode</b>: 400+ problems solved</p>
     </td>
-    <td width="50%" valign="top">
-      <h3>🔔 Beckonbell <sub>(招手鈴)</sub></h3>
-      <sub><code>Desktop app · WIP · open source soon</code></sub>
-      <p>Running several AI chats at once? Beckonbell watches them and gives you tiered nudges when one is waiting for you, or when you've drifted off to a video.</p>
-      <img src="https://img.shields.io/badge/Tauri%202-24C8DB?style=flat-square&logo=tauri&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white"/>
-      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📐 <a href="https://github.com/AnthonyQwO/ScoliSync">ScoliSync</a></h3>
-      <sub><code>iOS app</code></sub>
-      <p>Spine posture tracker for iPhone: a CoreMotion digital scoliometer, Cobb angle measurement, monthly trend charts, photo records, and Brace / Rehab tabs.</p>
-      <img src="https://img.shields.io/badge/Swift-F54A2A?style=flat-square&logo=swift&logoColor=white"/>
-      <img src="https://img.shields.io/badge/SwiftUI-0D96F6?style=flat-square&logo=swift&logoColor=white"/>
-      <img src="https://img.shields.io/badge/CoreMotion-555555?style=flat-square&logo=apple&logoColor=white"/>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🚢 AI Ship Swarm Rescue</h3>
-      <sub><code>Capstone project</code></sub>
-      <p>Multi-ship search-and-rescue agents trained in a realistic ocean. I designed the research direction, the reward function and a 30-dim observation (navigation + radar). <b>82%</b> rescue success vs. 50% for manual search.</p>
-      <img src="https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white"/>
-      <img src="https://img.shields.io/badge/ML--Agents-2196F3?style=flat-square"/>
-      <img src="https://img.shields.io/badge/Crest%20Ocean-0891B2?style=flat-square"/>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎲 2048 TD-Learning Agent</h3>
-      <sub><code>Reinforcement learning</code></sub>
-      <p>A 2048 player trained with temporal-difference learning on a lookup-table n-tuple network, using 32-way isomorphic symmetry to share what it learns.</p>
-      <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
-      <img src="https://img.shields.io/badge/TD%20Learning-16A34A?style=flat-square"/>
-      <img src="https://img.shields.io/badge/n--tuple-F59E0B?style=flat-square"/>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🟢 <a href="https://github.com/AnthonyQwO/SlimeHome">SlimeHome</a></h3>
-      <sub><code>Game × LLM</code></sub>
-      <p>A slime-raising game where you talk to your slime in natural language. Godot handles the game and an LLM module answers through a FastAPI server.</p>
-      <img src="https://img.shields.io/badge/Godot-478CBF?style=flat-square&logo=godotengine&logoColor=white"/>
-      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-      <img src="https://img.shields.io/badge/LLM-8B5CF6?style=flat-square"/>
+    <td width="45%" valign="top" align="center">
+      <a href="https://leetcode.com/anthonyqwo">
+        <img src="https://leetcard.jacoblin.cool/anthonyqwo?theme=dark&font=Fira%20Code&ext=heatmap" width="100%" alt="LeetCode stats"/>
+      </a>
     </td>
   </tr>
 </table>
 
+## Projects
+
+### Research: [Synthetic Scoliosis Gait](https://github.com/anthonyqwo/synth-scoliosis-gait)
+
+Can synthetic walking data help screen for scoliosis? Starting from X-rays, I fit a 3D spine template vertebra by
+vertebra (four corner points each, translation + rotation), project it back to check corners that were held out of the
+fit, then transfer the candidate pose to a human body and generate gait. The question is whether this raises
+ScoNet-MT's Macro F1 and neutral-class recall on the real Scoliosis1K test set.
+
+A first version that only bent the body shape made things worse (Macro F1 fell from 81.24% to 14.44%), probably because
+the model learned to tell real from synthetic data instead of reading the curve. So the current experiments balance
+class and source separately and measure that leakage directly. Ongoing, with a teammate.
+
+<sub>PyTorch · OpenGait / ScoNet-MT · Scoliosis1K · 3D registration</sub>
+
+### Beckonbell 🔔 (招手鈴)
+
+Running several AI chats at once? Beckonbell watches them and gives you tiered nudges when one is waiting for you,
+or when you've drifted off to a video. It's a desktop app, still a work in progress, and will be open source soon.
+
+<sub>Tauri 2 · Rust · React</sub>
+
+### Other things I've built
+
+- **[ScoliSync](https://github.com/AnthonyQwO/ScoliSync)** · iOS app.
+  Spine posture tracker for iPhone: a CoreMotion digital scoliometer, Cobb angle measurement, monthly trend charts,
+  photo records, and Brace / Rehab tabs.<br/>
+  <sub>Swift · SwiftUI · CoreMotion</sub>
+
+- **AI Ship Swarm Rescue** · capstone project.
+  Multi-ship search-and-rescue agents trained in a realistic ocean. I designed the research direction, the reward
+  function and a 30-dim observation (navigation + radar). **82%** rescue success vs. 50% for manual search.<br/>
+  <sub>Unity · ML-Agents · Crest Ocean</sub>
+
+- **VR Combat Boss Rush** · VR game.
+  A stationary VR boss fight for Quest 3: sword-swing detection, parry windows and a boss state machine.<br/>
+  <sub>Unity 6 · OpenXR · Quest 3</sub>
+
+- **[SlimeHome](https://github.com/AnthonyQwO/SlimeHome)** · game × LLM.
+  A slime-raising game where you talk to your slime in natural language. Godot handles the game and an LLM module
+  answers through a FastAPI server.<br/>
+  <sub>Godot · FastAPI · LLM</sub>
+
 <details>
-<summary><b>🧰 More projects (click to expand)</b></summary>
+<summary><b>Smaller projects, hardware & coursework</b></summary>
 <br/>
 
 | Project | What it is | Stack |
 |---|---|---|
-| 🎵 **Wireframe Wave** | 3D retro synthwave music player with a custom perspective-projection engine for the wireframe terrain | Flutter |
-| ⚔️ **VR Combat Boss Rush** | Stationary VR boss fight: sword-swing detection, parry windows, boss state machine | Unity 6 · OpenXR · Quest 3 |
-| 🏠 **Cyber Butler** | Smart-home sensing & automation controlled through MCP and HTTP | Pico W · Flask · SQLite |
-| 🌫️ **Low-Power Env Monitor** | CO₂ / PM2.5 / temperature-humidity monitor on a custom PCB with load-switch power gating | ESP32-S3 · EasyEDA |
-| 🦿 **TrotBot (Project-GAIT)** | Bio-inspired linkage walking robot with servo drive and inverse kinematics | Servos · IK |
-| ✏️ **DrawEmoji** | Cross-platform full-stack app that recognizes images and doodles on distributed workers | Full-stack · App |
-| 📱 **iOSUltimateTicTacToe** · **iOSAlgorithmsApp** | iOS game and algorithm visualizer | Swift |
-| 🤖 **CS50AI** | Projects from Harvard's CS50 AI course | Python |
+| **Wireframe Wave** | 3D retro synthwave music player with a custom perspective-projection engine for the wireframe terrain | Flutter |
+| **2048 TD-Learning Agent** | 2048 player trained with temporal-difference learning on a lookup-table n-tuple network, using 32-way isomorphic symmetry | C++ |
+| **Cyber Butler** | Smart-home sensing & automation controlled through MCP and HTTP | Pico W · Flask · SQLite |
+| **Low-Power Env Monitor** | CO₂ / PM2.5 / temperature-humidity monitor on a custom PCB with load-switch power gating | ESP32-S3 · EasyEDA |
+| **TrotBot (Project-GAIT)** | Bio-inspired linkage walking robot with servo drive and inverse kinematics | Servos · IK |
+| **DrawEmoji** | Cross-platform full-stack app that recognizes images and doodles on distributed workers | Full-stack · App |
+| **iOSUltimateTicTacToe** · **iOSAlgorithmsApp** | iOS game and algorithm visualizer | Swift |
+| **CS50AI** | Projects from Harvard's CS50 AI course | Python |
 
 </details>
 
-<!-- ===================== STATS ===================== -->
-## 📊 GitHub Stats
+## Activity
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AnthonyQwO&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnthonyQwO&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"/>
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=AnthonyQwO&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AnthonyQwO&show_icons=true&theme=transparent&hide_border=true" alt="GitHub stats"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AnthonyQwO&layout=compact&theme=transparent&hide_border=true&langs_count=8" alt="Top languages"/>
 </p>
 
 <!-- Snake animation: generated by .github/workflows/snake.yml -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AnthonyQwO/AnthonyQwO/output/github-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AnthonyQwO/AnthonyQwO/output/github-snake.svg"/>
-    <img alt="contribution snake" src="https://raw.githubusercontent.com/AnthonyQwO/AnthonyQwO/output/github-snake.svg"/>
-  </picture>
-</p>
-
-<!-- ===================== CONNECT ===================== -->
-## 🤝 Connect with Me
-
-<p align="center">
-  <a href="https://leetcode.com/anthonyqwo"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
-  <a href="https://medium.com/@anthonyqwo"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
-  <a href="https://www.youtube.com/@AnthonyQwO"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
-</p>
-
-<!-- ===================== FOOTER ===================== -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:1e3a8a,100:0f172a&height=120&section=footer" width="100%" alt="footer"/>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AnthonyQwO/AnthonyQwO/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AnthonyQwO/AnthonyQwO/output/github-snake.svg"/>
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/AnthonyQwO/AnthonyQwO/output/github-snake.svg"/>
+</picture>
