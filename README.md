@@ -1,9 +1,7 @@
-# Hi, I'm Anthony
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1e293b,100:334155&height=120&text=Hi%2C%20I'm%20Anthony&fontSize=38&fontColor=f1f5f9&fontAlignY=40&desc=Yu-An%20Tang%20%C2%B7%20M.S.%20CS%20%40%20NYCU&descSize=18&descAlignY=72" width="100%" alt="Hi, I'm Anthony · Yu-An Tang · M.S. CS @ NYCU"/>
 
-Yu-An Tang · M.S. CS @ NYCU
-
-I work on medical imaging (scoliosis screening from gait), write a lot of competitive programming code
-(ICPC Regional Bronze), wire things up with ESP32 and Raspberry Pi, and build games, apps and tools for fun.
+I write a lot of competitive programming code (ICPC Regional Bronze), wire things up with ESP32 and Raspberry Pi,
+and build games, apps and tools for fun. Lately that includes a side project on scoliosis screening from gait.
 
 [LeetCode](https://leetcode.com/anthonyqwo) · [Medium](https://medium.com/@anthonyqwo) · [YouTube](https://www.youtube.com/@AnthonyQwO)
 
@@ -11,7 +9,7 @@ I work on medical imaging (scoliosis screening from gait), write a lot of compet
 
 I'm an M.S. student in Computer Science at **National Yang Ming Chiao Tung University (NYCU)**, after a B.S. in CSE
 from **National Taiwan Ocean University**. My lab works on EEG signal processing and medical image processing.
-My own research is on **scoliosis screening from gait**: registering 3D spines to X-rays and testing whether
+On the side, I'm working on **scoliosis screening from gait**: registering 3D spines to X-rays and testing whether
 synthetic walking data helps a gait model spot spinal curvature.
 
 Outside the lab, I'm the main coder on my competitive programming team (ICPC, NCPC, CPE).
@@ -28,7 +26,7 @@ And I keep building games and interactive things with Unity, Godot and Flutter.
 
 <p>
   <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude"/>
-  <img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT"/>
+  <img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=openaigym&logoColor=white" alt="ChatGPT"/>
   <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini"/>
 </p>
 
