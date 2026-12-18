@@ -1,4 +1,6 @@
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1e293b,100:334155&height=120&text=Hi%2C%20I'm%20Anthony&fontSize=38&fontColor=f1f5f9&fontAlignY=40&desc=Yu-An%20Tang%20%C2%B7%20M.S.%20CS%20%40%20NYCU&descSize=18&descAlignY=72" width="100%" alt="Hi, I'm Anthony · Yu-An Tang · M.S. CS @ NYCU"/>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0ea5e9&height=220&section=header&text=Hi%2C%20I'm%20Anthony&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=Yu-An%20Tang%20%E2%80%A2%20M.S.%20CS%20%40%20NYCU&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Hi, I'm Anthony · Yu-An Tang · M.S. CS @ NYCU"/>
+</p>
 
 I write a lot of competitive programming code (ICPC Regional Bronze), wire things up with ESP32 and Raspberry Pi,
 and build games, apps and tools for fun. Lately that includes a side project on scoliosis screening from gait.
@@ -28,6 +30,8 @@ And I keep building games and interactive things with Unity, Godot and Flutter.
   <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude"/>
   <img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=openaigym&logoColor=white" alt="ChatGPT"/>
   <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini"/>
+  <br/>
+  <sub>Claude wrote this README, so of course Claude's badge ended up first.</sub>
 </p>
 
 > I used to list C++, Python, Swift, Dart, Unity, ESP32... here.
@@ -40,13 +44,12 @@ And I keep building games and interactive things with Unity, Godot and Flutter.
 > It got so bad that I kept forgetting which one was waiting for me,
 > so I built **Beckonbell** to ring a bell when they need me. Yes, I had the AIs help build that too. 🔔
 
-<details>
-<summary>The stack I used to list</summary>
-<br/>
+For the record, here's what I actually work with when the AIs are not doing it for me:
 
-`C++` · `Python` · `Swift` · `Dart` · `Rust` · `Unity` · `Godot` · `Flutter` · `ESP32 / Pico / STM32`
-
-</details>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg"/>
+  <img src="assets/skills-light.svg" width="100%" alt="Medical imaging and ML: Python, PyTorch, OpenGait / ScoNet-MT, 3D registration, TD learning, ML-Agents. Competitive programming: C++, ICPC / NCPC / CPE. Embedded and hardware: ESP32 / ESP32-S3, Pico W, STM32, Raspberry Pi, PCB / EasyEDA, Servos / IK. Games and XR: Unity 6, Godot, OpenXR / Quest 3. Apps and tools: Swift / SwiftUI / CoreMotion, Flutter / Dart, Tauri 2 / Rust / React, FastAPI, Flask / SQLite."/>
+</picture>
 
 ## Competitive Programming
 
@@ -83,6 +86,16 @@ ScoNet-MT's Macro F1 and neutral-class recall on the real Scoliosis1K test set.
 A first version that only bent the body shape made things worse (Macro F1 fell from 81.24% to 14.44%), probably because
 the model learned to tell real from synthetic data instead of reading the curve. So the current experiments balance
 class and source separately and measure that leakage directly. Ongoing, with a teammate.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/research-pipeline-dark.svg"/>
+  <img src="assets/research-pipeline-light.svg" width="100%" alt="Pipeline: X-ray with 4 corner points per vertebra, then 3D spine registration (translation and rotation, checked on held-out corners), then body pose transfer, then synthetic gait (class and source balanced), then ScoNet-MT screening (Macro F1 and neutral recall on the real test set)."/>
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/research-results-dark.svg"/>
+  <img src="assets/research-results-light.svg" width="100%" alt="Macro F1 on the real test set, seed 0: E2 real data only 81.24%, E4 first synthetic version 14.44%, E9 class and source balanced 66.07%. E4 predicted 748 of 749 samples as negative."/>
+</picture>
 
 <sub>PyTorch · OpenGait / ScoNet-MT · Scoliosis1K · 3D registration</sub>
 
@@ -144,3 +157,7 @@ or when you've drifted off to a video. It's a desktop app, still a work in progr
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AnthonyQwO/AnthonyQwO/output/github-snake.svg"/>
   <img alt="contribution snake" src="https://raw.githubusercontent.com/AnthonyQwO/AnthonyQwO/output/github-snake.svg"/>
 </picture>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:1e3a8a,100:0f172a&height=120&section=footer" width="100%" alt=""/>
+</p>
